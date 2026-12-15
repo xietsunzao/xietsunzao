@@ -1,12 +1,6 @@
 Backend engineer. When a library I use has a bug, I send the fix upstream.
 
 <p>
-  <img src="images/globe.svg" width="16" height="16" alt=""> <a href="https://www.jefrimaruli.dev">jefrimaruli.dev</a>&nbsp;&nbsp;&nbsp;
-  <img src="images/file.svg" width="16" height="16" alt=""> <a href="https://cv.jefrimaruli.dev/resume.pdf">CV</a>&nbsp;&nbsp;&nbsp;
-  <img src="images/linkedin.svg" width="16" height="16" alt=""> <a href="https://www.linkedin.com/in/jefri-maruli/">LinkedIn</a>
-</p>
-
-<p>
   <img src="https://streak-stats.demolab.com/?user=xietsunzao&theme=dark&hide_border=true" alt="GitHub contribution streak" height="145">
   <a href="https://holopin.io/@xietsunzao"><img src="https://holopin.me/xietsunzao" alt="Holopin badges" height="145"></a>
 </p>
