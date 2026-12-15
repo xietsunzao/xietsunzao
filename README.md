@@ -19,12 +19,14 @@ Backend engineer. When a library I use has a bug, I send the fix upstream.
 
 ### Side project
 
+<img src="images/drift.png" alt="Drift's Batches page, a grid of vector art batches drawn by the agents" width="340" align="right">
+
 **Drift** is a desktop studio where AI agents draw vector art for Adobe Stock. A lead agent splits each picture among up to 3 painter agents, and every drawing passes a quality gate before upload. Adobe Stock approval went from 65% to 87% after I moved my batches to it.
 
-<img src="images/drift.png" alt="Drift's Batches page, a grid of vector art batches drawn by the agents" width="720">
+<br clear="right">
 
 ### Badges
 
-<a href="https://holopin.io/@xietsunzao"><img src="https://holopin.me/xietsunzao" alt="Holopin badges" width="480"></a>
+<a href="https://holopin.io/@xietsunzao"><img src="https://holopin.me/xietsunzao" alt="Holopin badges" width="340"></a>
 
 Portfolio at [jefrimaruli.dev](https://www.jefrimaruli.dev), CV at [cv.jefrimaruli.dev](https://cv.jefrimaruli.dev/resume.pdf), and [LinkedIn](https://www.linkedin.com/in/jefri-maruli/).
