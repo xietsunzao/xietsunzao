@@ -1,6 +1,12 @@
 Backend engineer. When a library I use has a bug, I send the fix upstream.
 
 <p>
+  <img src="images/globe.svg" width="16" height="16" alt=""> <a href="https://www.jefrimaruli.dev">jefrimaruli.dev</a>&nbsp;&nbsp;&nbsp;
+  <img src="images/file.svg" width="16" height="16" alt=""> <a href="https://cv.jefrimaruli.dev/resume.pdf">CV</a>&nbsp;&nbsp;&nbsp;
+  <img src="images/linkedin.svg" width="16" height="16" alt=""> <a href="https://www.linkedin.com/in/jefri-maruli/">LinkedIn</a>
+</p>
+
+<p>
   <img src="https://streak-stats.demolab.com/?user=xietsunzao&theme=dark&hide_border=true" alt="GitHub contribution streak" height="145">
   <a href="https://holopin.io/@xietsunzao"><img src="https://holopin.me/xietsunzao" alt="Holopin badges" height="145"></a>
 </p>
@@ -30,9 +36,3 @@ Backend engineer. When a library I use has a bug, I send the fix upstream.
 **Drift** is a desktop studio where AI agents draw vector art for Adobe Stock. A lead agent splits each picture among up to 3 painter agents, and every drawing passes a quality gate before upload. Adobe Stock approval went from 65% to 87% after I moved my batches to it.
 
 <br clear="right">
-
-<p>
-  <img src="images/globe.svg" width="16" height="16" alt="Portfolio"> <a href="https://www.jefrimaruli.dev">jefrimaruli.dev</a><br>
-  <img src="images/file.svg" width="16" height="16" alt="CV"> <a href="https://cv.jefrimaruli.dev/resume.pdf">CV (PDF)</a><br>
-  <img src="images/linkedin.svg" width="16" height="16" alt="LinkedIn"> <a href="https://www.linkedin.com/in/jefri-maruli/">LinkedIn</a>
-</p>
