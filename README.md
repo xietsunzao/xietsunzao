@@ -31,4 +31,8 @@ Backend engineer. When a library I use has a bug, I send the fix upstream.
 
 <br clear="right">
 
-Portfolio at [jefrimaruli.dev](https://www.jefrimaruli.dev), CV at [cv.jefrimaruli.dev](https://cv.jefrimaruli.dev/resume.pdf), and [LinkedIn](https://www.linkedin.com/in/jefri-maruli/).
+<p>
+  <img src="images/globe.svg" width="16" height="16" alt="Portfolio"> <a href="https://www.jefrimaruli.dev">jefrimaruli.dev</a><br>
+  <img src="images/file.svg" width="16" height="16" alt="CV"> <a href="https://cv.jefrimaruli.dev/resume.pdf">CV (PDF)</a><br>
+  <img src="images/linkedin.svg" width="16" height="16" alt="LinkedIn"> <a href="https://www.linkedin.com/in/jefri-maruli/">LinkedIn</a>
+</p>
