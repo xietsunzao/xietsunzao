@@ -1,9 +1,11 @@
-Backend engineer in Bandung, Indonesia. I work on an ICU monitoring platform at Stenella Care, mostly in NestJS and TypeScript, plus the Rust installer that sets it up on hospital servers. Before that I wrote Go services for a multiplayer game and built government and banking systems in PHP.
+Backend engineer. I build APIs and services in TypeScript (NestJS), Go and Rust, and send fixes upstream when a library I use has a bug. Earlier work includes government and banking systems in PHP.
 
 <p>
   <img src="https://github-readme-xietsunzao.vercel.app/api?username=xietsunzao&custom_title=Jefri%20Maruli&theme=dark&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&hide_rank=true" alt="GitHub stats for Jefri Maruli" height="165">
   <img src="https://streak-stats.demolab.com/?user=xietsunzao&theme=dark&hide_border=true" alt="GitHub contribution streak" height="165">
 </p>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xietsunzao&theme=github_dark" alt="Contribution activity for the last year" width="720">
 
 ### Merged upstream
 
