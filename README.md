@@ -1,12 +1,12 @@
 Backend engineer. When a library I use has a bug, I send the fix upstream.
 
 <p>
-  <img src="https://github-readme-xietsunzao.vercel.app/api?username=xietsunzao&custom_title=Jefri%20Maruli&theme=dark&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&hide_rank=true" alt="GitHub stats for Jefri Maruli" height="165">
-  <img src="https://streak-stats.demolab.com/?user=xietsunzao&theme=dark&hide_border=true" alt="GitHub contribution streak" height="165">
+  <img src="https://streak-stats.demolab.com/?user=xietsunzao&theme=dark&hide_border=true" alt="GitHub contribution streak" height="137">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xietsunzao&theme=github_dark" alt="Contribution activity for the last year" height="137">
 </p>
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xietsunzao&theme=github_dark" alt="Contribution activity for the last year" height="125">
-  <a href="https://holopin.io/@xietsunzao"><img src="https://holopin.me/xietsunzao" alt="Holopin badges" height="125"></a>
+  <img src="https://github-readme-xietsunzao.vercel.app/api?username=xietsunzao&custom_title=Jefri%20Maruli&theme=dark&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&hide_rank=true" alt="GitHub stats for Jefri Maruli" height="175">
+  <a href="https://holopin.io/@xietsunzao"><img src="https://holopin.me/xietsunzao" alt="Holopin badges" height="175"></a>
 </p>
 
 ### Stack
