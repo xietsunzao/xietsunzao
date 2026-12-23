@@ -34,6 +34,6 @@ Backend engineer. When a library I use has a bug, I send the fix upstream.
 
 <img src="images/drift.png" alt="Drift's Batches page, a grid of vector art batches drawn by the agents" width="340" align="right">
 
-**Drift** is a desktop studio where AI agents draw vector art for Adobe Stock. A lead agent splits each picture among up to 3 painter agents, and every drawing passes a quality gate before upload. Adobe Stock approval went from 65% to 87% after I moved my batches to it.
+**Drift** is a desktop studio where AI agents draw vector art for Adobe Stock. A lead agent splits each picture among up to 3 painter agents, and every drawing passes a quality gate before upload.
 
 <br clear="right">
